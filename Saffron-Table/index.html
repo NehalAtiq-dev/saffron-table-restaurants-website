@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saffron Table | Premium Dining in Gujranwala</title>
+  <meta name="description" content="Discover Saffron Table in Gujranwala, Pakistan: fresh flavours, thoughtful hospitality and an elegant dining experience.">
+  <meta property="og:title" content="Saffron Table">
+  <meta property="og:description" content="Dine, relax and enjoy at Saffron Table, Gujranwala.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero.jpg">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/images/hero.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Saffron Table home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 10c-8 0-14 6-14 14 0 2 .4 4 1 6-6 1-11 6-11 12 0 7 6 12 13 12h22c7 0 13-5 13-12 0-6-5-11-11-12 .6-2 1-4 1-6 0-8-6-14-14-14Z"/><path d="M25 31c5-4 9-4 14 0M20 43h24M24 54v-8M40 54v-8M32 54v-8"/></svg></span>
+        <span><strong>Saffron Table</strong><small>DINE • RELAX • ENJOY</small></span>
+      </a>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-trigger" type="button" aria-label="View cart, 0 items" aria-controls="cart-drawer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span>Cart</span><span class="cart-count" aria-hidden="true">0</span>
+        </button>
+        <a class="button button-gold nav-cta" href="#reservation">Book a Table <span aria-hidden="true">→</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">GOOD FOOD • GOOD MOOD</p>
+          <h1 id="hero-title">Delicious Food<br><span>Freshly</span> Served</h1>
+          <p class="hero-description">Experience the perfect blend of taste, ambience and hospitality at Saffron Table.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#menu" data-show-full-menu>Explore Menu <span aria-hidden="true">→</span></a>
+            <button class="watch-button" type="button" data-watch>
+              <span class="play" aria-hidden="true">▶</span>
+              <span>Watch Video</span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/images/hero.jpg" width="1200" height="675" alt="A freshly prepared signature dish served in warm restaurant lighting" fetchpriority="high" decoding="async">
+          <span class="hero-image-accent" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-label="Our highlights">
+      <div class="container feature-grid">
+        <article><span class="feature-icon" aria-hidden="true">♨</span><h2>Expert Chefs</h2><p>Culinary Masters</p></article>
+        <article><span class="feature-icon" aria-hidden="true">♜</span><h2>Fresh Ingredients</h2><p>Quality First</p></article>
+        <article><span class="feature-icon" aria-hidden="true">◆</span><h2>Elegant Ambiance</h2><p>Dine in Style</p></article>
+        <article><span class="feature-icon" aria-hidden="true">♧</span><h2>Excellent Service</h2><p>Always Here</p></article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading row-heading">
+          <div><p class="eyebrow">OUR MENU</p><h2 id="menu-title">Taste the Best</h2><p class="menu-note">Sample menu • Prices in USD</p></div>
+          <button class="text-button" type="button" data-view-menu aria-pressed="false">View Full Menu <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="menu-filters" role="group" aria-label="Filter menu">
+          <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="starters" aria-pressed="false">Starters</button>
+          <button type="button" class="filter" data-filter="burgers" aria-pressed="false">Burgers</button>
+          <button type="button" class="filter" data-filter="pizza" aria-pressed="false">Pizza</button>
+          <button type="button" class="filter" data-filter="pasta" aria-pressed="false">Pasta</button>
+          <button type="button" class="filter" data-filter="main" aria-pressed="false">Main Course</button>
+          <button type="button" class="filter" data-filter="bbq" aria-pressed="false">BBQ</button>
+          <button type="button" class="filter" data-filter="desserts" aria-pressed="false">Desserts</button>
+          <button type="button" class="filter" data-filter="drinks" aria-pressed="false">Drinks</button>
+        </div>
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-card" data-category="pasta" data-featured data-id="creamy-pasta" data-name="Creamy Pasta" data-price="12.50">
+            <img src="assets/images/pasta.jpg" width="900" height="600" loading="lazy" alt="Creamy pasta garnished with herbs">
+            <div class="menu-card-body"><h3>Creamy Pasta</h3><p>Silky pasta, herbs and parmesan</p><strong>$12.50</strong><button type="button" class="add-button" aria-label="Add Creamy Pasta to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card" data-category="pizza" data-featured data-id="margherita-pizza" data-name="Margherita Pizza" data-price="14">
+            <img src="assets/images/pizza.jpg" width="900" height="675" loading="lazy" alt="Margherita pizza with basil">
+            <div class="menu-card-body"><h3>Margherita Pizza</h3><p>Tomato, mozzarella and fresh basil</p><strong>$14.00</strong><button type="button" class="add-button" aria-label="Add Margherita Pizza to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card" data-category="burgers" data-featured data-id="classic-burger" data-name="Classic Burger" data-price="11.5">
+            <img src="assets/images/burger.jpg" width="900" height="600" loading="lazy" alt="Classic cheeseburger with vegetables">
+            <div class="menu-card-body"><h3>Classic Burger</h3><p>Grilled beef, cheese and house sauce</p><strong>$11.50</strong><button type="button" class="add-button" aria-label="Add Classic Burger to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card" data-category="main" data-featured data-id="grilled-chicken" data-name="Grilled Chicken" data-price="18">
+            <img src="assets/images/chicken.jpg" width="900" height="600" loading="lazy" alt="Grilled chicken served with vegetables">
+            <div class="menu-card-body"><h3>Grilled Chicken</h3><p>Chargrilled chicken with seasonal sides</p><strong>$18.00</strong><button type="button" class="add-button" aria-label="Add Grilled Chicken to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="pasta" data-id="mushroom-pasta" data-name="Mushroom Pasta" data-price="15.5" hidden>
+            <img src="assets/images/pasta.jpg" width="900" height="600" loading="lazy" alt="Pasta tossed with mushrooms and herbs">
+            <div class="menu-card-body"><h3>Mushroom Pasta</h3><p>Roasted mushrooms, parmesan and thyme</p><strong>$15.50</strong><button type="button" class="add-button" aria-label="Add Mushroom Pasta to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="pizza" data-id="bbq-chicken-pizza" data-name="BBQ Chicken Pizza" data-price="16" hidden>
+            <img src="assets/images/pizza.jpg" width="900" height="675" loading="lazy" alt="Pizza topped with chicken and fresh herbs">
+            <div class="menu-card-body"><h3>BBQ Chicken Pizza</h3><p>Smoky sauce, chicken and mozzarella</p><strong>$16.00</strong><button type="button" class="add-button" aria-label="Add BBQ Chicken Pizza to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="burgers" data-id="saffron-stack" data-name="Saffron Stack" data-price="13.5" hidden>
+            <img src="assets/images/burger.jpg" width="900" height="600" loading="lazy" alt="Stacked gourmet burger with lettuce and tomato">
+            <div class="menu-card-body"><h3>Saffron Stack</h3><p>Double grilled patty and house saffron sauce</p><strong>$13.50</strong><button type="button" class="add-button" aria-label="Add Saffron Stack to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="bbq" data-id="bbq-platter" data-name="BBQ Platter" data-price="21" hidden>
+            <img src="assets/images/bbq.jpg" width="900" height="600" loading="lazy" alt="Smoky barbecue platter served with grilled vegetables">
+            <div class="menu-card-body"><h3>BBQ Platter</h3><p>Chargrilled favourites with a smoky glaze</p><strong>$21.00</strong><button type="button" class="add-button" aria-label="Add BBQ Platter to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="starters" data-id="garden-starter" data-name="Garden Starter" data-price="7.5" hidden>
+            <img src="assets/images/starter.jpg" width="900" height="600" loading="lazy" alt="Fresh vegetable starter">
+            <div class="menu-card-body"><h3>Garden Starter</h3><p>Seasonal vegetables and house dressing</p><strong>$7.50</strong><button type="button" class="add-button" aria-label="Add Garden Starter to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="main" data-id="herb-grilled-fish" data-name="Herb-Grilled Fish" data-price="19" hidden>
+            <img src="assets/images/chicken.jpg" width="900" height="600" loading="lazy" alt="Grilled main course with seasonal vegetables">
+            <div class="menu-card-body"><h3>Herb-Grilled Fish</h3><p>Fresh herbs, lemon and seasonal sides</p><strong>$19.00</strong><button type="button" class="add-button" aria-label="Add Herb-Grilled Fish to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="desserts" data-id="saffron-sweet" data-name="Saffron Sweet" data-price="8" hidden>
+            <img src="assets/images/dessert.jpg" width="900" height="675" loading="lazy" alt="Chocolate dessert">
+            <div class="menu-card-body"><h3>Saffron Sweet</h3><p>Warm chocolate and vanilla cream</p><strong>$8.00</strong><button type="button" class="add-button" aria-label="Add Saffron Sweet to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="desserts" data-id="chocolate-cake" data-name="Chocolate Cake" data-price="7.25" hidden>
+            <img src="assets/images/dessert.jpg" width="900" height="675" loading="lazy" alt="Rich chocolate cake with cream">
+            <div class="menu-card-body"><h3>Chocolate Cake</h3><p>Dark chocolate, soft sponge and cream</p><strong>$7.25</strong><button type="button" class="add-button" aria-label="Add Chocolate Cake to cart" data-cart-add>+</button></div>
+          </article>
+          <article class="menu-card extra-card" data-category="drinks" data-id="citrus-cooler" data-name="Citrus Cooler" data-price="5" hidden>
+            <img src="assets/images/drinks.jpg" width="900" height="600" loading="lazy" alt="Refreshing house drink">
+            <div class="menu-card-body"><h3>Citrus Cooler</h3><p>Citrus, mint and sparkling soda</p><strong>$5.00</strong><button type="button" class="add-button" aria-label="Add Citrus Cooler to cart" data-cart-add>+</button></div>
+          </article>
+        </div>
+        <div class="menu-more-wrap"><button type="button" class="button button-outline" data-show-more aria-expanded="false">Show More</button></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img src="assets/images/interior.jpg" width="900" height="600" loading="lazy" alt="Warm premium restaurant dining interior">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT US</p>
+          <h2 id="about-title">A Restaurant<br>With a <span>Difference</span></h2>
+          <p>At Saffron Table, we believe great food brings people together. Our kitchen focuses on flavour, quality and memorable dining experiences.</p>
+          <div class="about-features">
+            <div><span aria-hidden="true">◉</span><p><strong>Fresh &amp; Quality</strong><small>Food</small></p></div>
+            <div><span aria-hidden="true">♡</span><p><strong>Warm &amp; Friendly</strong><small>Service</small></p></div>
+            <div><span aria-hidden="true">★</span><p><strong>Memorable</strong><small>Experience</small></p></div>
+          </div>
+          <a class="button button-gold" href="#story">Our Story <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="container story-detail reveal" id="story">
+        <img src="assets/images/chef.jpg" width="1200" height="675" loading="lazy" alt="A cook adding ingredients to a hot pan">
+        <div class="story-copy">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>Made with Care, Served with Warmth</h2>
+          <p>Saffron Table is imagined as a welcoming place to slow down, share a meal and enjoy the craft behind every plate. Our story is told through fresh ingredients, thoughtful preparation and an atmosphere that makes room for everyone at the table.</p>
+          <div class="story-timeline">
+            <div><span>01</span><p><strong>Thoughtful sourcing</strong><small>Start with ingredients chosen for flavour and freshness.</small></p></div>
+            <div><span>02</span><p><strong>Made in our kitchen</strong><small>Prepare each dish with care and a little creativity.</small></p></div>
+            <div><span>03</span><p><strong>Gather around</strong><small>Bring people together over a generous table.</small></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" aria-labelledby="experience-title">
+      <div class="container experience-grid">
+        <div class="experience-copy reveal">
+          <p class="eyebrow">THE SAFFRON EXPERIENCE</p>
+          <h2 id="experience-title">A Little More than a Meal</h2>
+          <p>Settle into a warm, relaxed atmosphere where a beautifully prepared plate and genuine hospitality take centre stage.</p>
+          <a class="text-button" href="#reservation">Plan your visit <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="experience-photos reveal">
+          <img class="experience-main" src="assets/images/interior.jpg" width="900" height="600" loading="lazy" alt="Inviting restaurant dining room with warm lighting">
+          <img class="experience-detail" src="assets/images/hero.jpg" width="1200" height="675" loading="lazy" alt="Freshly plated food ready to enjoy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">WHY SAFFRON TABLE</p><h2 id="why-title">Good Food, Thoughtfully Done</h2></div>
+        <div class="why-grid">
+          <article class="why-card reveal"><span aria-hidden="true">✦</span><h3>Fresh Ingredients</h3><p>Seasonal produce and quality ingredients lead the way.</p></article>
+          <article class="why-card reveal"><span aria-hidden="true">♨</span><h3>Expert Chefs</h3><p>Careful technique and a creative touch in every dish.</p></article>
+          <article class="why-card reveal"><span aria-hidden="true">◆</span><h3>Premium Dining</h3><p>An elegant setting designed for relaxed occasions.</p></article>
+          <article class="why-card reveal"><span aria-hidden="true">♡</span><h3>Excellent Hospitality</h3><p>A warm welcome and attentive service around the table.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Restaurant highlights">
+      <div class="container stats-grid">
+        <article><span aria-hidden="true">♧</span><div><strong>Sample</strong><p>Happy Customers</p></div></article>
+        <article><span aria-hidden="true">★</span><div><strong>Variety</strong><p>Signature Dishes</p></div></article>
+        <article><span aria-hidden="true">♨</span><div><strong>Local</strong><p>Dining Experience</p></div></article>
+        <article><span aria-hidden="true">●</span><div><strong>Demo</strong><p>Guest Satisfaction</p></div></article>
+      </div>
+    </section>
+
+    <section class="section offers-section" aria-labelledby="offers-title">
+      <div class="container">
+        <div class="section-heading row-heading">
+          <div><p class="eyebrow">SPECIAL OFFERS</p><h2 id="offers-title">A Treat for Every Table</h2></div>
+          <p class="demo-label">Sample offer concepts</p>
+        </div>
+        <div class="offers-grid">
+          <article class="offer-card reveal"><img src="assets/images/pizza.jpg" width="900" height="675" loading="lazy" alt="Freshly baked pizza for sharing"><div><span>FOR SHARING</span><h3>Pizza Night</h3><p>Choose a favourite pizza and make room for one more at the table.</p><button class="text-button" type="button" data-offer-category="pizza">Explore Offer <span aria-hidden="true">→</span></button></div></article>
+          <article class="offer-card reveal"><img src="assets/images/burger.jpg" width="900" height="600" loading="lazy" alt="Gourmet burger with fresh toppings"><div><span>HOUSE FAVOURITE</span><h3>The Burger Table</h3><p>Explore a satisfying selection of freshly prepared burgers.</p><button class="text-button" type="button" data-offer-category="burgers">Explore Offer <span aria-hidden="true">→</span></button></div></article>
+          <article class="offer-card reveal"><img src="assets/images/dessert.jpg" width="900" height="675" loading="lazy" alt="Chocolate dessert served with cream"><div><span>SAVE A LITTLE ROOM</span><h3>Something Sweet</h3><p>Finish the meal with a house dessert made for sharing.</p><button class="text-button" type="button" data-offer-category="desserts">Explore Offer <span aria-hidden="true">→</span></button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" aria-labelledby="testimonial-title">
+      <div class="container">
+        <div class="section-heading row-heading">
+          <div><p class="eyebrow">TESTIMONIALS</p><h2 id="testimonial-title">What Our Guests Say</h2></div>
+          <div class="slider-buttons">
+            <button type="button" class="round-button" data-testimonial-prev aria-label="Previous testimonial">←</button>
+            <button type="button" class="round-button" data-testimonial-next aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+        <p class="demo-label">Illustrative demo testimonials — not verified customer reviews</p>
+        <div class="testimonial-track" role="region" aria-label="Sample guest testimonials" aria-live="off" tabindex="0">
+          <article class="testimonial-card"><div class="avatar avatar-a">SA</div><blockquote>“An amazing dining experience! The food is exceptional and the ambience is perfect.”<cite>Sarah Khan — Demo Guest</cite></blockquote></article>
+          <article class="testimonial-card"><div class="avatar avatar-b">DM</div><blockquote>“Absolutely delicious food and friendly staff. Highly recommended!”<cite>David Miller — Demo Guest</cite></blockquote></article>
+          <article class="testimonial-card"><div class="avatar avatar-c">EC</div><blockquote>“A true gem! Every dish was fantastic. I’ll be back soon.”<cite>Emily Carter — Demo Guest</cite></blockquote></article>
+          <article class="testimonial-card"><div class="avatar avatar-d">AK</div><blockquote>“A lovely evening, thoughtful service and a menu with something for everyone.”<cite>Amir Khan — Demo Guest</cite></blockquote></article>
+          <article class="testimonial-card"><div class="avatar avatar-e">LM</div><blockquote>“A beautiful setting for a relaxed meal with friends and family.”<cite>Leena Malik — Demo Guest</cite></blockquote></article>
+          <article class="testimonial-card"><div class="avatar avatar-f">RH</div><blockquote>“Fresh flavours, a welcoming team and a lovely evening all around.”<cite>Rayan Hussain — Demo Guest</cite></blockquote></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading centered"><p class="eyebrow">GALLERY</p><h2 id="gallery-title">A Taste for the Eyes</h2></div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-wide" type="button" data-gallery="0"><img src="assets/images/hero.jpg" width="1200" height="675" loading="lazy" alt="Signature plated dish"><span>Signature Dish</span></button>
+          <button class="gallery-item" type="button" data-gallery="1"><img src="assets/images/interior.jpg" width="900" height="600" loading="lazy" alt="Elegant restaurant interior"><span>Interior</span></button>
+          <button class="gallery-item" type="button" data-gallery="2"><img src="assets/images/pasta.jpg" width="900" height="600" loading="lazy" alt="Fresh pasta"><span>Pasta</span></button>
+          <button class="gallery-item" type="button" data-gallery="3"><img src="assets/images/pizza.jpg" width="900" height="675" loading="lazy" alt="Stone baked pizza"><span>Pizza</span></button>
+          <button class="gallery-item" type="button" data-gallery="4"><img src="assets/images/bbq.jpg" width="900" height="600" loading="lazy" alt="Barbecue platter"><span>BBQ</span></button>
+          <button class="gallery-item" type="button" data-gallery="5"><img src="assets/images/dessert.jpg" width="900" height="675" loading="lazy" alt="Dessert selection"><span>Desserts</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation-strip final-cta" aria-label="Table reservation call to action">
+      <div class="container strip-content"><div><p class="eyebrow">YOUR TABLE IS WAITING</p><h2>Ready for an Unforgettable Dining Experience?</h2><p>Make room for a memorable meal at Saffron Table.</p></div><a class="button button-gold" href="#reservation">Book a Table <span aria-hidden="true">→</span></a></div>
+    </section>
+
+    <section class="section reservation-section" id="reservation" aria-labelledby="reservation-title">
+      <div class="container reservation-grid">
+        <div><p class="eyebrow">RESERVATION</p><h2 id="reservation-title">Reserve Your Table</h2><p>Share your preferences and review a reservation request. This demo does not book a table or send your information.</p></div>
+        <form class="reservation-form" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="res-name">Full Name</label><input id="res-name" name="name" type="text" autocomplete="name" required><small class="error"></small></div>
+            <div class="field"><label for="res-phone">Phone Number</label><input id="res-phone" name="phone" type="tel" autocomplete="tel" placeholder="+92..." required><small class="error"></small></div>
+            <div class="field"><label for="res-email">Email</label><input id="res-email" name="email" type="email" autocomplete="email" required><small class="error"></small></div>
+            <div class="field"><label for="res-date">Date</label><input id="res-date" name="date" type="date" required><small class="error"></small></div>
+            <div class="field"><label for="res-time">Time</label><input id="res-time" name="time" type="time" required><small class="error"></small></div>
+            <div class="field"><label for="res-guests">Number of Guests</label><input id="res-guests" name="guests" type="number" min="1" max="20" required><small class="error"></small></div>
+            <div class="field"><label for="res-seating">Preferred Seating</label><select id="res-seating" name="seating" required><option value="">Choose a preference</option><option value="indoor">Indoor dining</option><option value="patio">Patio</option><option value="quiet">Quiet area</option><option value="no-preference">No preference</option></select><small class="error"></small></div>
+            <div class="field field-wide"><label for="res-request">Special Requests</label><textarea id="res-request" name="request" rows="3" placeholder="Allergies, occasion or other requests"></textarea></div>
+          </div>
+          <button class="button button-gold" type="submit">Review Request <span aria-hidden="true">→</span></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section newsletter-section" aria-labelledby="newsletter-title">
+      <div class="container newsletter-card reveal">
+        <div><p class="eyebrow">STAY IN THE LOOP</p><h2 id="newsletter-title">A Little Saffron in Your Inbox</h2><p>Hear about menu inspiration, seasonal ideas and special occasions.</p></div>
+        <form class="newsletter-form" novalidate>
+          <label for="newsletter-email">Email address</label>
+          <div class="newsletter-input"><input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><button class="button button-gold" type="submit">Subscribe</button></div>
+          <p class="newsletter-note">Demo only: no mailing list is connected and your email is not stored.</p>
+          <p class="newsletter-error" id="newsletter-error"></p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info"><p class="eyebrow">CONTACT</p><h2 id="contact-title">Visit Saffron Table</h2><address><strong>Saffron Table</strong><br>Gujranwala, Pakistan<br><a href="tel:+92550000000">Sample: +92 55 000 0000</a><br><a href="mailto:hello@example.com">hello@example.com</a></address><p><strong>Sample Opening Hours</strong><br>Mon–Sun: 12:00 PM–11:00 PM</p></div>
+        <form class="contact-form" novalidate>
+          <div class="field"><label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" required><small class="error"></small></div>
+          <div class="field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required><small class="error"></small></div>
+          <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" required></textarea><small class="error"></small></div>
+          <button class="button button-gold" type="submit">Send Demo Message</button><p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand" href="#home" aria-label="Saffron Table home"><span class="brand-mark" aria-hidden="true">♨</span><span><strong>Saffron Table</strong><small>DINE • RELAX • ENJOY</small></span></a>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#reservation">Reservation</a><a href="#contact">Contact</a></nav>
+      <div class="socials"><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">◎</a><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">▶</a></div>
+    </div>
+    <div class="footer-bottom">© 2026 Saffron Table. All rights reserved.</div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <div class="modal-backdrop cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-header"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cart-title">Your Cart</h2></div><button type="button" class="modal-close cart-close" aria-label="Close cart">×</button></div>
+    <div class="cart-items" aria-live="polite"></div>
+    <div class="cart-empty"><span aria-hidden="true">◇</span><h3>Your cart is waiting</h3><p>Add a dish from the menu to get started.</p><button type="button" class="button button-outline cart-empty-browse">Browse the Menu</button></div>
+    <div class="cart-footer" hidden><div class="cart-subtotal"><span>Subtotal</span><strong>$0.00</strong></div><p>Sample menu prices in USD. No payment is processed.</p><button type="button" class="button button-gold cart-checkout">Proceed to Reservation <span aria-hidden="true">→</span></button></div>
+  </aside>
+  <div class="video-modal modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="video-title" hidden>
+    <div class="video-dialog">
+      <div class="video-heading"><div><p class="eyebrow">SAFFRON TABLE</p><h2 id="video-title">A Taste of the Kitchen</h2></div><button type="button" class="modal-close video-close" aria-label="Close video">×</button></div>
+      <video class="restaurant-video" controls playsinline preload="none" poster="assets/videos/video-poster.jpg">
+        <source src="assets/videos/restaurant-food.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+      <p class="video-status" role="status" aria-live="polite"></p>
+      <p class="video-credit">Video: <a href="https://www.pexels.com/license/" target="_blank" rel="noopener noreferrer">Pexels free stock video 3191902</a>.</p>
+    </div>
+  </div>
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+    <button type="button" class="lightbox-close" aria-label="Close image viewer">×</button>
+    <button type="button" class="lightbox-prev" aria-label="Previous image">←</button>
+    <img src="assets/images/hero.jpg" alt="Signature plated dish" width="1200" height="675">
+    <button type="button" class="lightbox-next" aria-label="Next image">→</button>
+  </div>
+</body>
+</html>
